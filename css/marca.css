@@ -1,0 +1,16 @@
+/* =====================================================================
+   CORES DA MARCA  -  gerado pelo montar_site.py a partir de loja.json
+   accent = cor de destaque (botões, linhas, detalhes). Use a cor do logo.
+   ===================================================================== */
+:root {
+  --accent: #d4a957;
+  --accent-hover: #dab56f;
+  --accent-ink: #d4a957;
+  --accent-soft: #d4a9572e;
+  --on-accent: #0a0907;
+  --bg: #0a0907;
+  --bg-alt: #100f0d;
+  --surface: #171715;
+  --surface-2: #201f1d;
+  --logo-h: 38px;
+}
